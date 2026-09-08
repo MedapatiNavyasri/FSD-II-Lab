@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+    <head>   
+        <title><%= title %></title>
+     </head>
+    <body>   
+        <h1>Welcome, <%= name %>!</h1>  
+         <p>Today is <%= date %></p>     
+         <h3>Your favorite subjects:</h3>   
+         <ul>     
+            <% subjects.forEach(function(sub) { %>       
+                <li><%= sub %></li>     <% }); %>   
+        </ul>     
+        <% if (isStudent) { %>     
+            <p>Status: You are registered as a student.</p>   
+        <% } 
+            else { %>     
+            <p>Status: Guest user.</p>   
+        <% } %> 
+    </body> 
+</html> 
