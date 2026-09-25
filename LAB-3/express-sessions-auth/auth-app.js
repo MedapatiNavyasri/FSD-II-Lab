@@ -14,7 +14,7 @@ app.use(session({
 const users = [
  { username: 'admin', password: bcrypt.hashSync('password123', 10) }
 ];
-// Middleware to protect routes
+// Middleware to protect routes 
 function isAuthenticated(req, res, next) {
  if (req.session.user) {
  return next();

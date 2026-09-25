@@ -7,9 +7,14 @@
 
     <h2>Resource Management</h2>
 
-    <!-- Accept data -->
+    <!-- Add Resource -->
     <form action="/resource" method="POST">
-        <input type="text" name="name" placeholder="Enter resource name" required>
+        <input 
+            type="text" 
+            name="name" 
+            placeholder="Enter resource name" 
+            required
+        >
         <button type="submit">Add Resource</button>
     </form>
 
@@ -22,7 +27,19 @@
                 - Name: <%= resource.name %>
 
                 <!-- Retrieve -->
-                <a href="/resource/<%= resource.id %>">View</a>
+                <a href="/resource/<%= resource.id %>">
+                    View
+                </a>
+
+                <!-- Delete -->
+                <form 
+                    action="/resource/<%= resource.id %>?_method=DELETE" 
+                    method="POST"
+                    style="display:inline;"
+                >
+                    <button type="submit">Delete</button>
+                </form>
+
             </li>
         <% }) %>
     </ul>
